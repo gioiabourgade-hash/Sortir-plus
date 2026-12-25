@@ -28,6 +28,20 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-55142285",
+    "title": "J'aime beaucoup ce que vous faites !",
+    "start": "2025-11-22",
+    "end": "2026-12-28",
+    "category": "Agenda local",
+    "place": "Théâtre Trianon",
+    "description": "La célèbre comédie aux 2 millions de spectateurs !",
+    "bookingUrl": "https://openagenda.com/theatre-trianon/events/55142285_jaime-beaucoup-ce-que-vous-faites-6258120",
+    "source": "https://openagenda.com/theatre-trianon/events/55142285_jaime-beaucoup-ce-que-vous-faites-6258120",
+    "credit": "Théâtre Trianon",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-38847681",
     "title": "MA FEMME PEUT EN CACHER UNE AUTRE",
     "start": "2025-11-29",
@@ -94,6 +108,20 @@
     "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/55193452_pollen-exhibition-at-the-bordeaux-museum-of-contemporary-art",
     "source": "https://openagenda.com/un-air-de-bordeaux/events/55193452_pollen-exhibition-at-the-bordeaux-museum-of-contemporary-art",
     "credit": "Un air de Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-86913257",
+    "title": "Chasse à l’héritage – Qui remportera la collection bordelaise d’Ernest Lenôtre ?",
+    "start": "2026-01-23",
+    "end": "2026-12-31",
+    "category": "Agenda local",
+    "place": "place de la Bourse",
+    "description": "Ernest Lenôtre, grand collectionneur originaire de Bordeaux, a laissé derrière lui une collection unique, inspirée des lieux qu’il a arpentés dans sa jeunesse.",
+    "bookingUrl": "https://openagenda.com/bordeauxvisite/events/86913257_chasse-a-lheritage-qui-remportera-la-collection-bordelaise-dernest-lenotre",
+    "source": "https://openagenda.com/bordeauxvisite/events/86913257_chasse-a-lheritage-qui-remportera-la-collection-bordelaise-dernest-lenotre",
+    "credit": "Bordeaux Visite",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -252,20 +280,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-85466714",
-    "title": "Visite - \"Le MADD en 1h\"",
-    "start": "2026-05-03",
-    "end": "2027-02-25",
-    "category": "Agenda local",
-    "place": "Musée des Arts décoratifs et du Design",
-    "description": "Qu’il est difficile de choisir entre la visite de la nouvelle exposition temporaire, celle de la collection permanente ou bien flâner dans le musée ! Ce parcours est fait pour vous.",
-    "bookingUrl": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/85466714_visite-le-madd-en-1h",
-    "source": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/85466714_visite-le-madd-en-1h",
-    "credit": "MADD - musée des Arts décoratifs et du Design, Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-93696470",
     "title": "Excursions dans le vignoble bordelais",
     "start": "2026-05-04",
@@ -406,6 +420,34 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-95334229",
+    "title": "\"Blackground : murmures des mornes\"",
+    "start": "2026-09-01",
+    "end": "2027-03-23",
+    "category": "Agenda local",
+    "place": "Capc Musée d'art contemporain de Bordeaux",
+    "description": "En ce moment au Capc, l’exposition collective « Blackground : murmures des mornes » explore les survivances de l’esclavage : ce qui demeure de sa violence, mais aussi ce qui lui a survécu.",
+    "bookingUrl": "https://openagenda.com/capc-musee-dart-contemporain-de-bordeaux/events/95334229_blackground-murmures-des-mornes-6752375",
+    "source": "https://openagenda.com/capc-musee-dart-contemporain-de-bordeaux/events/95334229_blackground-murmures-des-mornes-6752375",
+    "credit": "Capc Musée d'art contemporain de Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-45933880",
+    "title": "Alexandra Bircken, \"SomaSemaSoma\"",
+    "start": "2026-09-01",
+    "end": "2026-12-29",
+    "category": "Agenda local",
+    "place": "Capc Musée d'art contemporain de Bordeaux",
+    "description": "Exposition monographique de l’artiste allemande Alexandra Bircken qui sonde les comportements et les désirs humains, mais aussi la vulnérabilité des corps dans leur rapport avec la technique.",
+    "bookingUrl": "https://openagenda.com/capc-musee-dart-contemporain-de-bordeaux/events/45933880_alexandra-bircken-somasemasoma",
+    "source": "https://openagenda.com/capc-musee-dart-contemporain-de-bordeaux/events/45933880_alexandra-bircken-somasemasoma",
+    "credit": "Capc Musée d'art contemporain de Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-89390326",
     "title": "Exposition participative Miaou! au Muséum de Bordeaux",
     "start": "2026-09-01",
@@ -472,20 +514,6 @@
     "bookingUrl": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/43716969_exposition-morceaux-choisis-2",
     "source": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/43716969_exposition-morceaux-choisis-2",
     "credit": "MADD - musée des Arts décoratifs et du Design, Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-98771006",
-    "title": "Atelier dessin et peinture",
-    "start": "2026-09-18",
-    "end": "2027-06-11",
-    "category": "Agenda local",
-    "place": "Ehpad village terre nègre",
-    "description": "Exploration et approfondissement des techniques de dessin et de peinture le vendredi de 10h à 12h.",
-    "bookingUrl": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/98771006_atelier-dessin-et-peinture-3571432",
-    "source": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/98771006_atelier-dessin-et-peinture-3571432",
-    "credit": "Carte jeune Bordeaux Métropole",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -714,6 +742,20 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-73728991",
+    "title": "Choeur de meufs",
+    "start": "2026-11-02",
+    "end": "2027-08-02",
+    "category": "Agenda local",
+    "place": "La Maison Marandon",
+    "description": "Chœur sensible et terriblement vivant, polyphonie et autogestion, lieu de répétition fixe à la Maison Ouverte les lundi soir.",
+    "bookingUrl": "https://openagenda.com/la-maison-ouverte/events/73728991_choeur-de-meufs",
+    "source": "https://openagenda.com/la-maison-ouverte/events/73728991_choeur-de-meufs",
+    "credit": "La Maison Ouverte",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-2647764",
     "title": "EXPO PHOTOS AFP - TRIBUNES DE LA PRESSE",
     "start": "2026-11-02",
@@ -798,6 +840,20 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-32787107",
+    "title": "Ligue Magnus - Calendrier des matchs des Boxers de Bordeaux",
+    "start": "2026-11-13",
+    "end": "2027-03-02",
+    "category": "Agenda local",
+    "place": "Patinoire Mériadeck",
+    "description": "Retrouvez l'intégralité des matchs des Boxers de Bordeaux, l'équipe de Hockey sur glace locale !",
+    "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/32787107_hockey-l-synerglace-ligue-magnus-boxers-home-games-schedule",
+    "source": "https://openagenda.com/un-air-de-bordeaux/events/32787107_hockey-l-synerglace-ligue-magnus-boxers-home-games-schedule",
+    "credit": "Un air de Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-30926474",
     "title": "Vos événements de fin d'année chez Les Décantés",
     "start": "2026-11-13",
@@ -812,15 +868,15 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-91183434",
-    "title": "Cycle bien être et sportif",
-    "start": "2026-11-19",
-    "end": "2027-01-14",
+    "sourceId": "openagenda-79447605",
+    "title": "Gym douce",
+    "start": "2026-11-17",
+    "end": "2027-02-02",
     "category": "Agenda local",
-    "place": "Echoppe seniors saint seurin",
-    "description": "tous les jeudis de 14h00 à 15h00",
-    "bookingUrl": "https://openagenda.com/bordeaux-seniors/events/91183434_cycle-bien-etre-et-sportif",
-    "source": "https://openagenda.com/bordeaux-seniors/events/91183434_cycle-bien-etre-et-sportif",
+    "place": "Echoppe Seniors Albert 1er",
+    "description": "tous les mardis de 10h30 à 11h30",
+    "bookingUrl": "https://openagenda.com/bordeaux-seniors/events/79447605_gym-douce-2302724",
+    "source": "https://openagenda.com/bordeaux-seniors/events/79447605_gym-douce-2302724",
     "credit": "Bordeaux Seniors",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
@@ -896,6 +952,20 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-24365328",
+    "title": "Le meilleur de l'homme c'est... Sa femme",
+    "start": "2026-11-27",
+    "end": "2026-12-28",
+    "category": "Agenda local",
+    "place": "Théâtre Molière",
+    "description": "Et si la paix des ménages passait enfin par une bonne crise de rire ?",
+    "bookingUrl": "https://openagenda.com/theatre-trianon/events/24365328_le-meilleur-de-lhomme-cest-sa-femme",
+    "source": "https://openagenda.com/theatre-trianon/events/24365328_le-meilleur-de-lhomme-cest-sa-femme",
+    "credit": "Théâtre Trianon",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-20724859",
     "title": "Marché de Noël de Bordeaux",
     "start": "2026-11-27",
@@ -906,20 +976,6 @@
     "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/20724859_mercado-de-navidad-en-burdeos",
     "source": "https://openagenda.com/un-air-de-bordeaux/events/20724859_mercado-de-navidad-en-burdeos",
     "credit": "Un air de Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-49149766",
-    "title": "Vente de sapin de Noël",
-    "start": "2026-11-28",
-    "end": "2026-12-24",
-    "category": "Agenda local",
-    "place": "Bordeaux",
-    "description": "Votre sapin de Noël en vente tout près de chez vous",
-    "bookingUrl": "https://openagenda.com/noel-a-bordeaux/events/49149766_vente-de-sapin-de-noel-9463417",
-    "source": "https://openagenda.com/noel-a-bordeaux/events/49149766_vente-de-sapin-de-noel-9463417",
-    "credit": "Noël à Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -948,6 +1004,20 @@
     "bookingUrl": "https://openagenda.com/mediatheques-de-pessac/events/61719134_un-gros-bazar",
     "source": "https://openagenda.com/mediatheques-de-pessac/events/61719134_un-gros-bazar",
     "credit": "Médiathèques de Pessac",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-65303664",
+    "title": "Exposition de peintures : Bordeaux fantastique",
+    "start": "2026-12-03",
+    "end": "2026-12-31",
+    "category": "Agenda local",
+    "place": "Bibliothèque Pierre Veilletet",
+    "description": "Les élèves de l'atelier peinture de Tristan Paulais (AGJA Bordeaux Caudéran) proposent leurs créations à partir d'une figure imposée : un monument de Bordeaux à associer à une créature fantastique.",
+    "bookingUrl": "https://openagenda.com/bordeaux-bibliotheques/events/65303664_exposition-de-peintures-bordeaux-fantastique",
+    "source": "https://openagenda.com/bordeaux-bibliotheques/events/65303664_exposition-de-peintures-bordeaux-fantastique",
+    "credit": "Bibliothèques de Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -1176,104 +1246,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-80640921",
-    "title": "PIERRE ET LE LOUP",
-    "start": "2026-12-21",
-    "end": "2026-12-24",
-    "category": "Agenda local",
-    "place": "Château Théâtre Descas",
-    "description": "Conte musical pour orchestre et comédien",
-    "bookingUrl": "https://openagenda.com/les-concerts-classiques/events/80640921_pierre-et-le-loup-6922306",
-    "source": "https://openagenda.com/les-concerts-classiques/events/80640921_pierre-et-le-loup-6922306",
-    "credit": "Les Concerts Classiques",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-61435956",
-    "title": "Les ateliers des vacances",
-    "start": "2026-12-22",
-    "end": "2026-12-24",
-    "category": "Agenda local",
-    "place": "Musée national des douanes",
-    "description": "Venez passer la fin d’année en famille au Musée national des douanes.",
-    "bookingUrl": "https://openagenda.com/musee-national-des-douanes/events/61435956_les-ateliers-des-vacances-2890173",
-    "source": "https://openagenda.com/musee-national-des-douanes/events/61435956_les-ateliers-des-vacances-2890173",
-    "credit": "Musée national des douanes",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-96065835",
-    "title": "Les vacances culturelles",
-    "start": "2026-12-22",
-    "end": "2026-12-30",
-    "category": "Agenda local",
-    "place": "Médiathèque Assia Djebar",
-    "description": "Du 22 au 30 décembre à la médiathèque",
-    "bookingUrl": "https://openagenda.com/ville-de-blanquefort/events/96065835_les-vacances-culturelles-1276590",
-    "source": "https://openagenda.com/ville-de-blanquefort/events/96065835_les-vacances-culturelles-1276590",
-    "credit": "Ville de Blanquefort",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-8644877",
-    "title": "\"Le nouveau Père Noël\"",
-    "start": "2026-12-23",
-    "end": "2026-12-24",
-    "category": "Agenda local",
-    "place": "L'Oscillo Théâtroscope",
-    "description": "Après des années passées à parcourir le monde, à distribuer des cadeaux et à faire briller les yeux des enfants, notre Père Noël sent que le moment est venu de passer le flambeau...",
-    "bookingUrl": "https://openagenda.com/ville-de-cenon/events/8644877_le-nouveau-pere-noel-1652870",
-    "source": "https://openagenda.com/ville-de-cenon/events/8644877_le-nouveau-pere-noel-1652870",
-    "credit": "Ville de Cenon",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-68430777",
-    "title": "Dîner du Réveillon de Noël au Gina",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "category": "Agenda local",
-    "place": "Gina",
-    "description": "Le soir du réveillon, prenez de la hauteur et retrouvez-vous autour d'une table festive, avec les lumières de Bordeaux en toile de fond.",
-    "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/68430777_diner-du-reveillon-de-noel-24-decembre",
-    "source": "https://openagenda.com/un-air-de-bordeaux/events/68430777_diner-du-reveillon-de-noel-24-decembre",
-    "credit": "Un air de Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-41830341",
-    "title": "LE NOËL D’ERNEST ET CÉLESTINE",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "category": "Agenda local",
-    "place": "Cinéma, Pôle Culturel Favols",
-    "description": "Animation | Dès 3 ans",
-    "bookingUrl": "https://openagenda.com/carbon-blanc-mediatheque/events/41830341_le-noel-dernest-et-celestine-117699",
-    "source": "https://openagenda.com/carbon-blanc-mediatheque/events/41830341_le-noel-dernest-et-celestine-117699",
-    "credit": "Pôle culturel Favols / Carbon-Blanc",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-6675587",
-    "title": "Le loto de Noël",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "category": "Agenda local",
-    "place": "Echoppe Seniors Jardin public",
-    "description": "Venez gagner des lots!",
-    "bookingUrl": "https://openagenda.com/bordeaux-seniors/events/6675587_le-loto-de-noel",
-    "source": "https://openagenda.com/bordeaux-seniors/events/6675587_le-loto-de-noel",
-    "credit": "Bordeaux Seniors",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-75681026",
     "title": "Brunch de Noël au Gina",
     "start": "2026-12-25",
@@ -1372,6 +1344,20 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-8078978",
+    "title": "Conseil Municipal",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "category": "Agenda local",
+    "place": "Hôtel de ville",
+    "description": "Les séances sont publiques, venez prendre place dans l'assistance !",
+    "bookingUrl": "https://openagenda.com/eysines/events/8078978_conseil-municipal-3595205",
+    "source": "https://openagenda.com/eysines/events/8078978_conseil-municipal-3595205",
+    "credit": "Ville d'Eysines",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-27409626",
     "title": "Stage d'anglais Pâtisserie Vacances de noël 🎄🍪",
     "start": "2026-12-28",
@@ -1396,6 +1382,20 @@
     "bookingUrl": "https://openagenda.com/musba_bordeaux/events/26407715_visite-bebes-au-musee-4087461",
     "source": "https://openagenda.com/musba_bordeaux/events/26407715_visite-bebes-au-musee-4087461",
     "credit": "Musée des Beaux-Arts Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-65432529",
+    "title": "Décore ton conte !",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "category": "Agenda local",
+    "place": "Bibliothèque La Bastide / Espace Miriam Makeba",
+    "description": "Découverte des contes et création d'un théâtre de papier",
+    "bookingUrl": "https://openagenda.com/bordeaux-bibliotheques/events/65432529_decore-ton-conte-2130023",
+    "source": "https://openagenda.com/bordeaux-bibliotheques/events/65432529_decore-ton-conte-2130023",
+    "credit": "Bibliothèques de Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   }
