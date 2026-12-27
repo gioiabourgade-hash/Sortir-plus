@@ -14,20 +14,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-27974368",
-    "title": "Elles pardonnent mais n'oublient jamais",
-    "start": "2025-10-31",
-    "end": "2026-12-30",
-    "category": "Agenda local",
-    "place": "Théâtre Trianon",
-    "description": "Une comédie sauvage et tendre ... mais surtout très sauvage !",
-    "bookingUrl": "https://openagenda.com/theatre-trianon/events/27974368_elles-pardonnent-mais-noublient-jamais",
-    "source": "https://openagenda.com/theatre-trianon/events/27974368_elles-pardonnent-mais-noublient-jamais",
-    "credit": "Théâtre Trianon",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-55142285",
     "title": "J'aime beaucoup ce que vous faites !",
     "start": "2025-11-22",
@@ -462,6 +448,20 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-72138372",
+    "title": "Atelier Dessin au fusain",
+    "start": "2026-09-02",
+    "end": "2026-12-30",
+    "category": "Agenda local",
+    "place": "Echoppe seniors Billaudel",
+    "description": "Tous les mercredis, 14h30",
+    "bookingUrl": "https://openagenda.com/bordeaux-seniors/events/72138372_atelier-dessin-au-fusain-2830288",
+    "source": "https://openagenda.com/bordeaux-seniors/events/72138372_atelier-dessin-au-fusain-2830288",
+    "credit": "Bordeaux Seniors",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-89456276",
     "title": "Bleu Sauvage : le street art s'invite au Musée Mer Marine",
     "start": "2026-09-11",
@@ -472,6 +472,20 @@
     "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/89456276_bleu-sauvage-el-street-art-se-instala-en-el-musee-mer-marine",
     "source": "https://openagenda.com/un-air-de-bordeaux/events/89456276_bleu-sauvage-el-street-art-se-instala-en-el-musee-mer-marine",
     "credit": "Un air de Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-76411815",
+    "title": "Atelier Arts Plastiques",
+    "start": "2026-09-16",
+    "end": "2027-06-16",
+    "category": "Agenda local",
+    "place": "Ehpad village terre nègre",
+    "description": "Atelier découverte et exploration de différentes techniques artistiques le mercredi de 14h30 à 16h pour les enfants et adolescents.",
+    "bookingUrl": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/76411815_atelier-arts-plastiques-9516974",
+    "source": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/76411815_atelier-arts-plastiques-9516974",
+    "credit": "Carte jeune Bordeaux Métropole",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -546,20 +560,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-87843463",
-    "title": "Visite guidée architecturale",
-    "start": "2026-09-27",
-    "end": "2026-12-27",
-    "category": "Agenda local",
-    "place": "La Cité du Vin",
-    "description": "Explorez l'architecture si originale de la Cité du Vin !",
-    "bookingUrl": "https://openagenda.com/la-cite-du-vin/events/87843463_visite-guidee-architecturale-3650932",
-    "source": "https://openagenda.com/la-cite-du-vin/events/87843463_visite-guidee-architecturale-3650932",
-    "credit": "La Cité du Vin",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-94176699",
     "title": "Exposition \"Crotte ! Que fait le microbiote ?\" à Cap Sciences",
     "start": "2026-10-03",
@@ -570,20 +570,6 @@
     "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/94176699_poop-what-does-the-microbiome-do-exhibition-at-cap-sciences",
     "source": "https://openagenda.com/un-air-de-bordeaux/events/94176699_poop-what-does-the-microbiome-do-exhibition-at-cap-sciences",
     "credit": "Un air de Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-23051853",
-    "title": "L'EXPOSITION ARTS ET SCIENCES  \"Causeries animales\"",
-    "start": "2026-10-06",
-    "end": "2026-12-26",
-    "category": "Agenda local",
-    "place": "Forum des Arts et de la Culture",
-    "description": "L’exposition « Causeries animales » propose une immersion sensible et ludique au cœur du monde animal, à destination de tous les publics dès 4 ans.",
-    "bookingUrl": "https://openagenda.com/ville-de-talence/events/23051853_lexposition-arts-et-sciences-causeries-animales",
-    "source": "https://openagenda.com/ville-de-talence/events/23051853_lexposition-arts-et-sciences-causeries-animales",
-    "credit": "Ville de Talence",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -658,6 +644,20 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-98355659",
+    "title": "Atelier en famille - \"Modelage céramique\"",
+    "start": "2026-10-21",
+    "end": "2027-02-24",
+    "category": "Agenda local",
+    "place": "Musée des Arts décoratifs et du Design",
+    "description": "En partenariat avec le Studio Primitif",
+    "bookingUrl": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/98355659_atelier-en-famille-modelage-ceramique",
+    "source": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/98355659_atelier-en-famille-modelage-ceramique",
+    "credit": "MADD - musée des Arts décoratifs et du Design, Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-15278625",
     "title": "Oscar et la dame rose",
     "start": "2026-10-22",
@@ -668,20 +668,6 @@
     "bookingUrl": "https://openagenda.com/theatre-trianon/events/15278625_oscar-et-la-dame-rose-4712221",
     "source": "https://openagenda.com/theatre-trianon/events/15278625_oscar-et-la-dame-rose-4712221",
     "credit": "Théâtre Trianon",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-3300939",
-    "title": "Visite partagée de l’exposition \"Blackground : murmures des mornes\"",
-    "start": "2026-10-24",
-    "end": "2026-12-26",
-    "category": "Agenda local",
-    "place": "Frac Nouvelle-Aquitaine MÉCA",
-    "description": "1 fois par mois !",
-    "bookingUrl": "https://openagenda.com/frac-meca-les-actus-/events/3300939_visite-partagee-de-lexposition-blackground-murmures-des-mornes-2261368",
-    "source": "https://openagenda.com/frac-meca-les-actus-/events/3300939_visite-partagee-de-lexposition-blackground-murmures-des-mornes-2261368",
-    "credit": "Frac MÉCA - Les actus !",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -1396,6 +1382,20 @@
     "bookingUrl": "https://openagenda.com/bordeaux-bibliotheques/events/97695284_visites-commentees-exposition-mechants-lenvers-des-contes",
     "source": "https://openagenda.com/bordeaux-bibliotheques/events/97695284_visites-commentees-exposition-mechants-lenvers-des-contes",
     "credit": "Bibliothèques de Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-55287744",
+    "title": "Atelier « Poème suspendu » avec l’artiste Jiwon Lee",
+    "start": "2026-12-30",
+    "end": "2027-04-24",
+    "category": "Agenda local",
+    "place": "Frac Nouvelle-Aquitaine MECA",
+    "description": "une rencontre créative entre sculpture et poésie visuelle",
+    "bookingUrl": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/55287744_atelier-poeme-suspendu-avec-lartiste-jiwon-lee-8472409",
+    "source": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/55287744_atelier-poeme-suspendu-avec-lartiste-jiwon-lee-8472409",
+    "credit": "Carte jeune Bordeaux Métropole",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   }
