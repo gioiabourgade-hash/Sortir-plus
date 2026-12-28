@@ -294,20 +294,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-28370351",
-    "title": "On choisit pas sa famille !",
-    "start": "2026-05-15",
-    "end": "2026-12-31",
-    "category": "Agenda local",
-    "place": "Théâtre Trianon",
-    "description": "L’un des plus grand succès théâtral enfin à Bordeaux : 17 personnages interprétés par 5 comédien·nes virtuoses - Une performance jubilatoire à cent à l’heure.",
-    "bookingUrl": "https://openagenda.com/theatre-trianon/events/28370351_on-choisit-pas-sa-famille-6504819",
-    "source": "https://openagenda.com/theatre-trianon/events/28370351_on-choisit-pas-sa-famille-6504819",
-    "credit": "Théâtre Trianon",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-9034791",
     "title": "Exposition \"Blackground : murmures des mornes\"",
     "start": "2026-06-12",
@@ -630,20 +616,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-7885842",
-    "title": "Quinie Araguas",
-    "start": "2026-10-15",
-    "end": "2026-12-27",
-    "category": "Agenda local",
-    "place": "Centre d'Art Contemporain Pierre Brana - Château Lescombes",
-    "description": "Exposition centre d'art contemporain Pierre Brana",
-    "bookingUrl": "https://openagenda.com/eysines/events/7885842_quinie-araguas",
-    "source": "https://openagenda.com/eysines/events/7885842_quinie-araguas",
-    "credit": "Ville d'Eysines",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-98355659",
     "title": "Atelier en famille - \"Modelage céramique\"",
     "start": "2026-10-21",
@@ -654,6 +626,20 @@
     "bookingUrl": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/98355659_atelier-en-famille-modelage-ceramique",
     "source": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/98355659_atelier-en-famille-modelage-ceramique",
     "credit": "MADD - musée des Arts décoratifs et du Design, Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-27485955",
+    "title": "Le fantôme de Montaigne",
+    "start": "2026-10-21",
+    "end": "2026-12-30",
+    "category": "Agenda local",
+    "place": "Musée d'Aquitaine",
+    "description": "visite_commentee",
+    "bookingUrl": "https://openagenda.com/musee-daquitaine/events/27485955_le-fantome-de-montaigne-2142601",
+    "source": "https://openagenda.com/musee-daquitaine/events/27485955_le-fantome-de-montaigne-2142601",
+    "credit": "Musée d'Aquitaine",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -752,6 +738,34 @@
     "bookingUrl": "https://openagenda.com/cap-sciences/events/62440860_exposition-anatomik-park-a-cap-sciences",
     "source": "https://openagenda.com/cap-sciences/events/62440860_exposition-anatomik-park-a-cap-sciences",
     "credit": "Cap Sciences",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-67246889",
+    "title": "Atelier « Poème suspendu » avec l’artiste Jiwon Lee",
+    "start": "2026-11-08",
+    "end": "2026-12-30",
+    "category": "Agenda local",
+    "place": "Frac Nouvelle-Aquitaine MECA",
+    "description": "Comment mettre en espace des souvenirs et leur donner vie à travers les mots ?",
+    "bookingUrl": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/67246889_atelier-poeme-suspendu-avec-lartiste-jiwon-lee",
+    "source": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/67246889_atelier-poeme-suspendu-avec-lartiste-jiwon-lee",
+    "credit": "Carte jeune Bordeaux Métropole",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-84060521",
+    "title": "Atelier « Poème suspendu » avec l’artiste Jiwon Lee",
+    "start": "2026-11-08",
+    "end": "2026-12-30",
+    "category": "Agenda local",
+    "place": "Frac Nouvelle-Aquitaine MÉCA",
+    "description": "Comment mettre en espace des souvenirs et leur donner vie à travers les mots ?",
+    "bookingUrl": "https://openagenda.com/frac-meca-les-actus-/events/84060521_atelier-poeme-suspendu-avec-lartiste-jiwon-lee-5962093",
+    "source": "https://openagenda.com/frac-meca-les-actus-/events/84060521_atelier-poeme-suspendu-avec-lartiste-jiwon-lee-5962093",
+    "credit": "Frac MÉCA - Les actus !",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -920,20 +934,6 @@
     "bookingUrl": "https://openagenda.com/theatre-trianon/events/24365328_le-meilleur-de-lhomme-cest-sa-femme",
     "source": "https://openagenda.com/theatre-trianon/events/24365328_le-meilleur-de-lhomme-cest-sa-femme",
     "credit": "Théâtre Trianon",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-20724859",
-    "title": "Marché de Noël de Bordeaux",
-    "start": "2026-11-27",
-    "end": "2026-12-27",
-    "category": "Agenda local",
-    "place": "Place des Quinconces",
-    "description": "Le Marché de Noël revient en décembre ! Entre illuminations et produits locaux, un mois de fête attend les visiteurs.",
-    "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/20724859_mercado-de-navidad-en-burdeos",
-    "source": "https://openagenda.com/un-air-de-bordeaux/events/20724859_mercado-de-navidad-en-burdeos",
-    "credit": "Un air de Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -1246,20 +1246,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-92550404",
-    "title": "Les Quatre Saisons de Vivaldi et musiques de Noël",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "category": "Agenda local",
-    "place": "Eglise Notre Dame",
-    "description": "Schubert Vivaldi Bach Corelli & Ave Maria",
-    "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/92550404_les-quatre-saisons-de-vivaldi-et-musiques-de-noel",
-    "source": "https://openagenda.com/un-air-de-bordeaux/events/92550404_les-quatre-saisons-de-vivaldi-et-musiques-de-noel",
-    "credit": "Un air de Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-49391642",
     "title": "Pouic Pouic",
     "start": "2026-12-27",
@@ -1270,20 +1256,6 @@
     "bookingUrl": "https://openagenda.com/compagnie-presence-saison-2025-2026/events/49391642_pouic-pouic-9933189",
     "source": "https://openagenda.com/compagnie-presence-saison-2025-2026/events/49391642_pouic-pouic-9933189",
     "credit": "Compagnie Présence - Saison 2026-2027",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-15448220",
-    "title": "Visite atelier - \"SOS d'un prepper en détresse\"",
-    "start": "2026-12-27",
-    "end": "2027-02-28",
-    "category": "Agenda local",
-    "place": "Musée des Arts décoratifs et du Design",
-    "description": "Venez découvrir le temps de cette visite atelier l’une des facettes de l’exposition, la communication, en vous initiant notamment au code Morse international.",
-    "bookingUrl": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/15448220_visite-atelier-sos-dun-prepper-en-detresse",
-    "source": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/15448220_visite-atelier-sos-dun-prepper-en-detresse",
-    "credit": "MADD - musée des Arts décoratifs et du Design, Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -1312,20 +1284,6 @@
     "bookingUrl": "https://openagenda.com/augustine-ecole-de-langues/events/27409626_stage-danglais-patisserie-vacances-de-noel",
     "source": "https://openagenda.com/augustine-ecole-de-langues/events/27409626_stage-danglais-patisserie-vacances-de-noel",
     "credit": "Augustine, école de langues",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-26407715",
-    "title": "Visite Bébés au musée",
-    "start": "2026-12-28",
-    "end": "2027-04-23",
-    "category": "Agenda local",
-    "place": "Musée des Beaux-Arts de Bordeaux",
-    "description": "autour des collections permanentes du musée",
-    "bookingUrl": "https://openagenda.com/musba_bordeaux/events/26407715_visite-bebes-au-musee-4087461",
-    "source": "https://openagenda.com/musba_bordeaux/events/26407715_visite-bebes-au-musee-4087461",
-    "credit": "Musée des Beaux-Arts Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -1396,6 +1354,48 @@
     "bookingUrl": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/55287744_atelier-poeme-suspendu-avec-lartiste-jiwon-lee-8472409",
     "source": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/55287744_atelier-poeme-suspendu-avec-lartiste-jiwon-lee-8472409",
     "credit": "Carte jeune Bordeaux Métropole",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-59392325",
+    "title": "Atelier « Poème suspendu » avec l’artiste Jiwon Lee",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "category": "Agenda local",
+    "place": "Frac Nouvelle-Aquitaine MÉCA",
+    "description": "Cet atelier propose une rencontre créative entre sculpture et poésie visuelle.",
+    "bookingUrl": "https://openagenda.com/frac-meca-les-actus-/events/59392325_atelier-poeme-suspendu-avec-lartiste-jiwon-lee-2066621",
+    "source": "https://openagenda.com/frac-meca-les-actus-/events/59392325_atelier-poeme-suspendu-avec-lartiste-jiwon-lee-2066621",
+    "credit": "Frac MÉCA - Les actus !",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-12433637",
+    "title": "Don du sang",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "category": "Agenda local",
+    "place": "Salle Antonin Larroque - centre Pierre Mendès France",
+    "description": "Sauvez des vies en donnant votre sang",
+    "bookingUrl": "https://openagenda.com/ville-de-saint-medard-en-jalles/events/12433637_don-du-sang-3408624",
+    "source": "https://openagenda.com/ville-de-saint-medard-en-jalles/events/12433637_don-du-sang-3408624",
+    "credit": "Ville de Saint-Médard-en-Jalles",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-37427827",
+    "title": "Jouons avec les livres",
+    "start": "2026-12-30",
+    "end": "2027-03-03",
+    "category": "Agenda local",
+    "place": "Bibliothèque Pablo Neruda",
+    "description": "Chaque mercredi, retrouvez les bibliothécaires de Pablo Neruda pour écouter la lecture d’un album. Vous pourrez ensuite découvrir un jeu inspiré de l’histoire lue.",
+    "bookingUrl": "https://openagenda.com/mediatheques-de-pessac/events/37427827_jouons-avec-les-livres-1157654",
+    "source": "https://openagenda.com/mediatheques-de-pessac/events/37427827_jouons-avec-les-livres-1157654",
+    "credit": "Médiathèques de Pessac",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   }
