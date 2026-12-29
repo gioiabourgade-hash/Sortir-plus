@@ -14,15 +14,15 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-55142285",
-    "title": "J'aime beaucoup ce que vous faites !",
-    "start": "2025-11-22",
-    "end": "2026-12-28",
+    "sourceId": "openagenda-27974368",
+    "title": "Elles pardonnent mais n'oublient jamais",
+    "start": "2025-10-31",
+    "end": "2026-12-30",
     "category": "Agenda local",
     "place": "Théâtre Trianon",
-    "description": "La célèbre comédie aux 2 millions de spectateurs !",
-    "bookingUrl": "https://openagenda.com/theatre-trianon/events/55142285_jaime-beaucoup-ce-que-vous-faites-6258120",
-    "source": "https://openagenda.com/theatre-trianon/events/55142285_jaime-beaucoup-ce-que-vous-faites-6258120",
+    "description": "Une comédie sauvage et tendre ... mais surtout très sauvage !",
+    "bookingUrl": "https://openagenda.com/theatre-trianon/events/27974368_elles-pardonnent-mais-noublient-jamais",
+    "source": "https://openagenda.com/theatre-trianon/events/27974368_elles-pardonnent-mais-noublient-jamais",
     "credit": "Théâtre Trianon",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
@@ -266,6 +266,20 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-85466714",
+    "title": "Visite - \"Le MADD en 1h\"",
+    "start": "2026-05-03",
+    "end": "2027-02-25",
+    "category": "Agenda local",
+    "place": "Musée des Arts décoratifs et du Design",
+    "description": "Qu’il est difficile de choisir entre la visite de la nouvelle exposition temporaire, celle de la collection permanente ou bien flâner dans le musée ! Ce parcours est fait pour vous.",
+    "bookingUrl": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/85466714_visite-le-madd-en-1h",
+    "source": "https://openagenda.com/musee-des-arts-decoratifs-et-du-design/events/85466714_visite-le-madd-en-1h",
+    "credit": "MADD - musée des Arts décoratifs et du Design, Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-93696470",
     "title": "Excursions dans le vignoble bordelais",
     "start": "2026-05-04",
@@ -290,6 +304,20 @@
     "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/42808847_bordeaux-metropole-visites-guidees-de-la-ville",
     "source": "https://openagenda.com/un-air-de-bordeaux/events/42808847_bordeaux-metropole-visites-guidees-de-la-ville",
     "credit": "Un air de Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-28370351",
+    "title": "On choisit pas sa famille !",
+    "start": "2026-05-15",
+    "end": "2026-12-31",
+    "category": "Agenda local",
+    "place": "Théâtre Trianon",
+    "description": "L’un des plus grand succès théâtral enfin à Bordeaux : 17 personnages interprétés par 5 comédien·nes virtuoses - Une performance jubilatoire à cent à l’heure.",
+    "bookingUrl": "https://openagenda.com/theatre-trianon/events/28370351_on-choisit-pas-sa-famille-6504819",
+    "source": "https://openagenda.com/theatre-trianon/events/28370351_on-choisit-pas-sa-famille-6504819",
+    "credit": "Théâtre Trianon",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -364,20 +392,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-83732071",
-    "title": "Atelier Drôle de face !",
-    "start": "2026-08-14",
-    "end": "2026-12-28",
-    "category": "Agenda local",
-    "place": "Musée des Beaux-Arts de Bordeaux",
-    "description": "dans le cadre des collections permanentes.",
-    "bookingUrl": "https://openagenda.com/musba_bordeaux/events/83732071_atelier-drole-de-face",
-    "source": "https://openagenda.com/musba_bordeaux/events/83732071_atelier-drole-de-face",
-    "credit": "Musée des Beaux-Arts Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-82246485",
     "title": "L'eau: une ressource vitale",
     "start": "2026-08-31",
@@ -388,34 +402,6 @@
     "bookingUrl": "https://openagenda.com/maison-du-jardinier-et-de-la-nature-en-ville/events/82246485_leau-une-ressource-vitale",
     "source": "https://openagenda.com/maison-du-jardinier-et-de-la-nature-en-ville/events/82246485_leau-une-ressource-vitale",
     "credit": "Maison du jardinier et de la nature en ville",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-95334229",
-    "title": "\"Blackground : murmures des mornes\"",
-    "start": "2026-09-01",
-    "end": "2027-03-23",
-    "category": "Agenda local",
-    "place": "Capc Musée d'art contemporain de Bordeaux",
-    "description": "En ce moment au Capc, l’exposition collective « Blackground : murmures des mornes » explore les survivances de l’esclavage : ce qui demeure de sa violence, mais aussi ce qui lui a survécu.",
-    "bookingUrl": "https://openagenda.com/capc-musee-dart-contemporain-de-bordeaux/events/95334229_blackground-murmures-des-mornes-6752375",
-    "source": "https://openagenda.com/capc-musee-dart-contemporain-de-bordeaux/events/95334229_blackground-murmures-des-mornes-6752375",
-    "credit": "Capc Musée d'art contemporain de Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-45933880",
-    "title": "Alexandra Bircken, \"SomaSemaSoma\"",
-    "start": "2026-09-01",
-    "end": "2026-12-29",
-    "category": "Agenda local",
-    "place": "Capc Musée d'art contemporain de Bordeaux",
-    "description": "Exposition monographique de l’artiste allemande Alexandra Bircken qui sonde les comportements et les désirs humains, mais aussi la vulnérabilité des corps dans leur rapport avec la technique.",
-    "bookingUrl": "https://openagenda.com/capc-musee-dart-contemporain-de-bordeaux/events/45933880_alexandra-bircken-somasemasoma",
-    "source": "https://openagenda.com/capc-musee-dart-contemporain-de-bordeaux/events/45933880_alexandra-bircken-somasemasoma",
-    "credit": "Capc Musée d'art contemporain de Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -444,6 +430,34 @@
     "bookingUrl": "https://openagenda.com/bordeaux-seniors/events/72138372_atelier-dessin-au-fusain-2830288",
     "source": "https://openagenda.com/bordeaux-seniors/events/72138372_atelier-dessin-au-fusain-2830288",
     "credit": "Bordeaux Seniors",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-69966524",
+    "title": "Cours Danse/Théâtre Floirac - \"Danse Narrative\"",
+    "start": "2026-09-09",
+    "end": "2027-06-23",
+    "category": "Agenda local",
+    "place": "Ecole Danielle Mitterrand",
+    "description": "La danse narrative est un réel terrain de jeu pour gagner en confiance, apprivoiser ses émotions.Un espace où chacun peut explorer son style, écouter les autres et s’amuser librement et sans jugement.",
+    "bookingUrl": "https://openagenda.com/ville-de-floirac/events/69966524_cours-dansetheatre-floirac-danse-narrative",
+    "source": "https://openagenda.com/ville-de-floirac/events/69966524_cours-dansetheatre-floirac-danse-narrative",
+    "credit": "Ville de Floirac",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-85649556",
+    "title": "Cours Danse/Théâtre Floirac - \"Expression Lab\"",
+    "start": "2026-09-09",
+    "end": "2027-06-23",
+    "category": "Agenda local",
+    "place": "Ecole Danielle Mitterrand",
+    "description": "La danse narrative est un réel terrain de jeu pour gagner en confiance, apprivoiser ses émotions.Un espace où chacun peut explorer son style, écouter les autres et s’amuser librement et sans jugement.",
+    "bookingUrl": "https://openagenda.com/ville-de-floirac/events/85649556_cours-dansetheatre-floirac-expression-lab",
+    "source": "https://openagenda.com/ville-de-floirac/events/85649556_cours-dansetheatre-floirac-expression-lab",
+    "credit": "Ville de Floirac",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -542,6 +556,20 @@
     "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/66510105_experiencia-de-realidad-virtual-les-impressionnistes",
     "source": "https://openagenda.com/un-air-de-bordeaux/events/66510105_experiencia-de-realidad-virtual-les-impressionnistes",
     "credit": "Un air de Bordeaux",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-83761592",
+    "title": "Ateliers théâtre Association Cdansnoscordes",
+    "start": "2026-09-24",
+    "end": "2027-09-30",
+    "category": "Agenda local",
+    "place": "Auditorium de Floirac",
+    "description": "4 ateliers hebdomadaires de pratique du théâtres pour adultes, ados (à partir de 12 ans), enfants (8/11) et enfants (5/7)",
+    "bookingUrl": "https://openagenda.com/ville-de-floirac/events/83761592_ateliers-theatre-association-cdansnoscordes",
+    "source": "https://openagenda.com/ville-de-floirac/events/83761592_ateliers-theatre-association-cdansnoscordes",
+    "credit": "Ville de Floirac",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -672,20 +700,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-73728991",
-    "title": "Choeur de meufs",
-    "start": "2026-11-02",
-    "end": "2027-08-02",
-    "category": "Agenda local",
-    "place": "La Maison Marandon",
-    "description": "Chœur sensible et terriblement vivant, polyphonie et autogestion, lieu de répétition fixe à la Maison Ouverte les lundi soir.",
-    "bookingUrl": "https://openagenda.com/la-maison-ouverte/events/73728991_choeur-de-meufs",
-    "source": "https://openagenda.com/la-maison-ouverte/events/73728991_choeur-de-meufs",
-    "credit": "La Maison Ouverte",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-2647764",
     "title": "EXPO PHOTOS AFP - TRIBUNES DE LA PRESSE",
     "start": "2026-11-02",
@@ -798,20 +812,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-32787107",
-    "title": "Ligue Magnus - Calendrier des matchs des Boxers de Bordeaux",
-    "start": "2026-11-13",
-    "end": "2027-03-02",
-    "category": "Agenda local",
-    "place": "Patinoire Mériadeck",
-    "description": "Retrouvez l'intégralité des matchs des Boxers de Bordeaux, l'équipe de Hockey sur glace locale !",
-    "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/32787107_hockey-l-synerglace-ligue-magnus-boxers-home-games-schedule",
-    "source": "https://openagenda.com/un-air-de-bordeaux/events/32787107_hockey-l-synerglace-ligue-magnus-boxers-home-games-schedule",
-    "credit": "Un air de Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-30926474",
     "title": "Vos événements de fin d'année chez Les Décantés",
     "start": "2026-11-13",
@@ -822,20 +822,6 @@
     "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/30926474_vos-evenements-de-fin-dannee-chez-les-decantes",
     "source": "https://openagenda.com/un-air-de-bordeaux/events/30926474_vos-evenements-de-fin-dannee-chez-les-decantes",
     "credit": "Un air de Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-79447605",
-    "title": "Gym douce",
-    "start": "2026-11-17",
-    "end": "2027-02-02",
-    "category": "Agenda local",
-    "place": "Echoppe Seniors Albert 1er",
-    "description": "tous les mardis de 10h30 à 11h30",
-    "bookingUrl": "https://openagenda.com/bordeaux-seniors/events/79447605_gym-douce-2302724",
-    "source": "https://openagenda.com/bordeaux-seniors/events/79447605_gym-douce-2302724",
-    "credit": "Bordeaux Seniors",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -863,6 +849,20 @@
     "description": "tous les mardis de 14h30 à 15h30",
     "bookingUrl": "https://openagenda.com/bordeaux-seniors/events/9429478_gym-fonctionnelle",
     "source": "https://openagenda.com/bordeaux-seniors/events/9429478_gym-fonctionnelle",
+    "credit": "Bordeaux Seniors",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-91183434",
+    "title": "Cycle bien être et sportif",
+    "start": "2026-11-19",
+    "end": "2027-01-14",
+    "category": "Agenda local",
+    "place": "Echoppe seniors saint seurin",
+    "description": "tous les jeudis de 14h00 à 15h00",
+    "bookingUrl": "https://openagenda.com/bordeaux-seniors/events/91183434_cycle-bien-etre-et-sportif",
+    "source": "https://openagenda.com/bordeaux-seniors/events/91183434_cycle-bien-etre-et-sportif",
     "credit": "Bordeaux Seniors",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
@@ -920,20 +920,6 @@
     "bookingUrl": "https://openagenda.com/noel-a-bordeaux/events/34315452_la-patinoire-de-glace-sur-la-place-pey-berland",
     "source": "https://openagenda.com/noel-a-bordeaux/events/34315452_la-patinoire-de-glace-sur-la-place-pey-berland",
     "credit": "Noël à Bordeaux",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-24365328",
-    "title": "Le meilleur de l'homme c'est... Sa femme",
-    "start": "2026-11-27",
-    "end": "2026-12-28",
-    "category": "Agenda local",
-    "place": "Théâtre Molière",
-    "description": "Et si la paix des ménages passait enfin par une bonne crise de rire ?",
-    "bookingUrl": "https://openagenda.com/theatre-trianon/events/24365328_le-meilleur-de-lhomme-cest-sa-femme",
-    "source": "https://openagenda.com/theatre-trianon/events/24365328_le-meilleur-de-lhomme-cest-sa-femme",
-    "credit": "Théâtre Trianon",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -1165,7 +1151,7 @@
     "sourceId": "openagenda-87877775",
     "title": "Sonarela, dans les yeux de Mozart - Spectacle immersif",
     "start": "2026-12-20",
-    "end": "2027-01-03",
+    "end": "2027-01-07",
     "category": "Agenda local",
     "place": "Théâtre Fémina",
     "description": "En première mondiale à Bordeaux, le nouveau spectacle musical immersif Sonarela fait découvrir Mozart sous une nouvelle lumière. Par les producteurs de Luminiscence.",
@@ -1232,6 +1218,34 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
+    "sourceId": "openagenda-34894753",
+    "title": "Visite à petits pas – Pour les 3 – 6 ans !",
+    "start": "2026-12-23",
+    "end": "2026-12-30",
+    "category": "Agenda local",
+    "place": "Frac Nouvelle-Aquitaine MÉCA",
+    "description": "Une sélection d’œuvres de l’exposition GORU GORU en famille, à hauteur des tout-petits",
+    "bookingUrl": "https://openagenda.com/frac-meca-les-actus-/events/34894753_visite-a-petits-pas-pour-les-3-6-ans-5320374",
+    "source": "https://openagenda.com/frac-meca-les-actus-/events/34894753_visite-a-petits-pas-pour-les-3-6-ans-5320374",
+    "credit": "Frac MÉCA - Les actus !",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-70014138",
+    "title": "Visite à petits pas – Pour les 3 – 6 ans !",
+    "start": "2026-12-23",
+    "end": "2026-12-30",
+    "category": "Agenda local",
+    "place": "Frac Nouvelle-Aquitaine MECA",
+    "description": "en famille, à hauteur des tout-petits",
+    "bookingUrl": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/70014138_visite-a-petits-pas-pour-les-3-6-ans-8332643",
+    "source": "https://openagenda.com/carte-jeune-bordeaux-metropole/events/70014138_visite-a-petits-pas-pour-les-3-6-ans-8332643",
+    "credit": "Carte jeune Bordeaux Métropole",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
     "sourceId": "openagenda-21086055",
     "title": "Guignol Guérin : Grande Exposition & Spectacles de Marionnettes à l’Hôtel de Ragueneau",
     "start": "2026-12-26",
@@ -1260,20 +1274,6 @@
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
   {
-    "sourceId": "openagenda-8078978",
-    "title": "Conseil Municipal",
-    "start": "2026-12-28",
-    "end": "2026-12-28",
-    "category": "Agenda local",
-    "place": "Hôtel de ville",
-    "description": "Les séances sont publiques, venez prendre place dans l'assistance !",
-    "bookingUrl": "https://openagenda.com/eysines/events/8078978_conseil-municipal-3595205",
-    "source": "https://openagenda.com/eysines/events/8078978_conseil-municipal-3595205",
-    "credit": "Ville d'Eysines",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
     "sourceId": "openagenda-27409626",
     "title": "Stage d'anglais Pâtisserie Vacances de noël 🎄🍪",
     "start": "2026-12-28",
@@ -1284,20 +1284,6 @@
     "bookingUrl": "https://openagenda.com/augustine-ecole-de-langues/events/27409626_stage-danglais-patisserie-vacances-de-noel",
     "source": "https://openagenda.com/augustine-ecole-de-langues/events/27409626_stage-danglais-patisserie-vacances-de-noel",
     "credit": "Augustine, école de langues",
-    "updatedAt": "",
-    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
-  },
-  {
-    "sourceId": "openagenda-65432529",
-    "title": "Décore ton conte !",
-    "start": "2026-12-29",
-    "end": "2026-12-29",
-    "category": "Agenda local",
-    "place": "Bibliothèque La Bastide / Espace Miriam Makeba",
-    "description": "Découverte des contes et création d'un théâtre de papier",
-    "bookingUrl": "https://openagenda.com/bordeaux-bibliotheques/events/65432529_decore-ton-conte-2130023",
-    "source": "https://openagenda.com/bordeaux-bibliotheques/events/65432529_decore-ton-conte-2130023",
-    "credit": "Bibliothèques de Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   },
@@ -1396,6 +1382,20 @@
     "bookingUrl": "https://openagenda.com/mediatheques-de-pessac/events/37427827_jouons-avec-les-livres-1157654",
     "source": "https://openagenda.com/mediatheques-de-pessac/events/37427827_jouons-avec-les-livres-1157654",
     "credit": "Médiathèques de Pessac",
+    "updatedAt": "",
+    "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
+  },
+  {
+    "sourceId": "openagenda-24397872",
+    "title": "Grand Dîner Spectacle du Nouvel An au Grain d'Folie",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "category": "Agenda local",
+    "place": "Le Grain d'Folie",
+    "description": "Célébrez le nouvel an dans un lieu d'exception près de Bordeaux, au Grand d'Folie !",
+    "bookingUrl": "https://openagenda.com/un-air-de-bordeaux/events/24397872_grand-diner-spectacle-du-nouvel-an-au-grain-dfolie",
+    "source": "https://openagenda.com/un-air-de-bordeaux/events/24397872_grand-diner-spectacle-du-nouvel-an-au-grain-dfolie",
+    "credit": "Un air de Bordeaux",
     "updatedAt": "",
     "license": "{'name': 'Licence Ouverte 2.0', 'id': 'etalab-2.0', 'url': 'https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/'}"
   }
